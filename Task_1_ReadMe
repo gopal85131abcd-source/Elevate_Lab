@@ -1,0 +1,17 @@
+# Task 1 - Data Cleaning & Preprocessing
+
+## Dataset
+Netflix Titles Dataset
+
+## Steps Performed
+- Checked dataset structure using .info() and .describe()
+- Identified and handled missing values
+- Filled categorical nulls with "Unknown"
+- Converted date_added to datetime format
+- Extracted year and month from date
+- Removed duplicate records
+- Standardized column names
+- Saved cleaned dataset
+
+## Outcome
+Prepared structured dataset ready for analysis and visualization.
